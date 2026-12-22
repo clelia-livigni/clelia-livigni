@@ -1,3 +1,4 @@
+![Cars contribution graph](https://raw.githubusercontent.com/clelia-livigni/clelia-livigni/HEAD/output/cars-graph.svg?v=3)
 ### Hi, I'm Clelia Li Vigni!
 
 I am a **PhD Candidate in Political Science and Sociology** at the **Scuola Normale Superiore** in Florence, Italy. My research examines labour, industrial relations, and the twin transition (green and technological) in the automotive industry, using qualitative methods.
