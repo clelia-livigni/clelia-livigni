@@ -15,7 +15,7 @@ I am a **PhD Candidate in Political Science and Sociology** at the **Scuola Norm
 * **2026:** *Just Transition o ristrutturazione permanente? La transizione elettrica nel gruppo Stellantis in Francia e in Italia e le conseguenze sulle condizioni di lavoro.* Quaderni di Rassegna Sindacale. ([Read article](PASTE_URL_HERE))
 * **2025:** *The Permanent Restructuring of Italy’s FCAStellantis Factories: An Anatomy of Labour and Unions Downfall.* Sociologia del Lavoro. ([Read article](PASTE_URL_HERE))
 
-![Cars contribution graph](https://raw.githubusercontent.com/clelia-livigni/clelia-livigni/HEAD/output/cars-graph.svg)
+![Cars contribution graph](https://raw.githubusercontent.com/clelia-livigni/clelia-livigni/HEAD/output/cars-graph.svg?v=3)
 
 #### 📫 Connect with me
 * **Website:** [clelia-livigni.github.io/personal-website](https://clelia-livigni.github.io/personal-website/)
